@@ -1,12 +1,32 @@
+
 package com.mycompany.strawberryslastdaygame;
 
-import java.io.IOException;
+import javafx.application.Platform;
 import javafx.fxml.FXML;
 
 public class MenuController {
 
     @FXML
-    private void switchToSecondary() throws IOException {
-        App.setRoot("secondary");
+    public void vaiJogar() {
+
+        ManuseioCenas.abrirGameplay();
+    }
+
+    @FXML
+    public void vaiRanking() {
+
+        ManuseioCenas.abrirRanking();
+    }
+
+    @FXML
+    public void vaiCreditos() {
+
+        ManuseioCenas.abrirCreditos();
+    }
+
+    @FXML
+    public void sair() {
+
+        Platform.exit();
     }
 }

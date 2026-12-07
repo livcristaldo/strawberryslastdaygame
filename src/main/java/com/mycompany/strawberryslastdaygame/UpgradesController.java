@@ -1,13 +1,22 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
+
 package com.mycompany.strawberryslastdaygame;
 
-/**
- *
- * @author livia_y8wdy01
- */
+import javafx.fxml.FXML;
+
 public class UpgradesController {
-    
+
+    @FXML
+    private void abrirLoja() {
+        ManuseioCenas.abrirLoja();
+    }
+
+    @FXML
+    private void abrirInventario() {
+        ManuseioCenas.abrirInventario();
+    }
+
+    @FXML
+    private void voltar() {
+        ManuseioCenas.abrirGameplay();
+    }
 }

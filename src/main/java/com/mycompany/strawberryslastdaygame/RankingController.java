@@ -1,13 +1,26 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
+
 package com.mycompany.strawberryslastdaygame;
 
-/**
- *
- * @author livia_y8wdy01
- */
+import javafx.fxml.FXML;
+import javafx.scene.control.Label;
+
 public class RankingController {
-    
+
+    @FXML
+    private Label lblRanking;
+
+    @FXML
+    public void initialize() {
+
+        int pontos = GameplayController.getPontos();
+
+        lblRanking.setText(
+                "Sua pontuação: " + pontos + " pontos"
+        );
+    }
+
+    @FXML
+    private void voltar() {
+        ManuseioCenas.abrirMenu();
+    }
 }

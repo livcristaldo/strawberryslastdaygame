@@ -1,24 +1,46 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
+
 package com.mycompany.strawberryslastdaygame;
 
+import javafx.geometry.Pos;
 import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 import javafx.scene.layout.VBox;
 
-/**
- *
- * @author livia_y8wdy01
- */
+public class MenuView {
 
-public class MenuView extends VBox {
+    public VBox criarMenu() {
 
-    public Label titulo = new Label("Strawberry's Last Day");
+        VBox menu = new VBox(20);
 
-    public Button jogar = new Button("JOGAR");
-    public Button options = new Button("OPTIONS");
+        menu.setAlignment(Pos.CENTER);
 
+        Label lblTitulo = new Label("Strawberry's Last Day");
+
+        lblTitulo.setStyle(
+                "-fx-font-size: 30px;"
+                + "-fx-font-weight: bold;"
+        );
+
+        Button btnJogar = new Button("Jogar");
+        Button btnRanking = new Button("Ranking");
+        Button btnCreditos = new Button("Créditos");
+        Button btnSair = new Button("Sair");
+
+        MenuController controller = new MenuController();
+
+        btnJogar.setOnAction(e -> controller.vaiJogar());
+        btnRanking.setOnAction(e -> controller.vaiRanking());
+        btnCreditos.setOnAction(e -> controller.vaiCreditos());
+        btnSair.setOnAction(e -> controller.sair());
+
+        menu.getChildren().addAll(
+                lblTitulo,
+                btnJogar,
+                btnRanking,
+                btnCreditos,
+                btnSair
+        );
+
+        return menu;
+    }
 }
-
